@@ -1,0 +1,335 @@
+/* Pharmacy Portal 2.0 - Blush Pink Theme */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fdf2f5;
+    color: #49343c;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+header {
+    background-color: #884b60;
+    color: white;
+    padding: 25px 5%;
+}
+
+header h1 {
+    margin: 0 0 20px;
+    font-size: 28px;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav a {
+    color: #fff0f5;
+    text-decoration: none;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+nav a:hover {
+    background-color: #a85e75;
+    color: white;
+}
+
+/* Main content */
+main {
+    width: 92%;
+    max-width: 1300px;
+    margin: 30px auto;
+    flex: 1;
+}
+
+h2 {
+    color: #884b60;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #a85e75;
+}
+
+p {
+    line-height: 1.6;
+}
+
+/* Welcome section */
+.welcome {
+    background: linear-gradient(135deg, #f4c2c2, #e8a5b5);
+    color: #633348;
+    padding: 40px;
+    border-radius: 14px;
+    margin-bottom: 35px;
+    box-shadow: 0 4px 12px #884b6020;
+}
+
+.welcome h2 {
+    color: #633348;
+    font-size: 30px;
+    margin-top: 0;
+}
+
+.welcome p {
+    color: #75465a;
+    margin-bottom: 0;
+}
+
+/* Dashboard cards */
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.dashboard-card {
+    background-color: white;
+    border: 1px solid #efd5de;
+    border-radius: 12px;
+    padding: 28px;
+    text-decoration: none;
+    color: #49343c;
+    box-shadow: 0 3px 10px #00000008;
+    transition: 0.2s;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    border-color: #c4788a;
+    box-shadow: 0 8px 20px #884b6020;
+}
+
+.dashboard-card h3 {
+    margin: 15px 0 10px;
+}
+
+.dashboard-card p {
+    color: #79666e;
+    font-size: 14px;
+}
+
+.card-icon {
+    display: inline-block;
+    font-size: 32px;
+    background-color: #fce4ec;
+    padding: 14px;
+    border-radius: 10px;
+}
+
+/* Forms */
+form {
+    background-color: white;
+    padding: 30px;
+    border: 1px solid #efd5de;
+    border-radius: 12px;
+    max-width: 650px;
+    margin: 25px 0;
+    box-shadow: 0 3px 12px #00000008;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #884b60;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 22px;
+    border: 1px solid #dfc5ce;
+    border-radius: 7px;
+    font-size: 15px;
+    font-family: inherit;
+    background-color: white;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #c4788a;
+    box-shadow: 0 0 0 3px #fce4ec;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Buttons */
+button,
+.btn {
+    display: inline-block;
+    background-color: #a85e75;
+    color: white;
+    border: none;
+    padding: 13px 24px;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover,
+.btn:hover {
+    background-color: #884b60;
+}
+
+/* Tables */
+.table-container {
+    overflow-x: auto;
+    background-color: white;
+    border-radius: 12px;
+    border: 1px solid #efd5de;
+    margin-top: 20px;
+    box-shadow: 0 3px 12px #00000008;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 14px;
+}
+
+th {
+    background-color: #884b60;
+    color: white;
+    padding: 16px;
+    white-space: nowrap;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #efd5de;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #fff5f7;
+}
+
+tbody tr:hover {
+    background-color: #fce4ec;
+}
+
+/* Success messages */
+.success {
+    background-color: #dcfce7;
+    color: #166534;
+    border-left: 5px solid #22c55e;
+    padding: 15px;
+    border-radius: 6px;
+    margin: 20px 0;
+}
+
+/* Error messages */
+.error {
+    background-color: #fee2e2;
+    color: #991b1b;
+    border-left: 5px solid #dc2626;
+    padding: 15px;
+    border-radius: 6px;
+    margin: 20px 0;
+}
+
+/* Stock status */
+.low-stock {
+    display: inline-block;
+    background-color: #fee2e2;
+    color: #b91c1c;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.in-stock {
+    display: inline-block;
+    background-color: #dcfce7;
+    color: #166534;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* Information section */
+.info {
+    background-color: #fce4ec;
+    border-left: 5px solid #c4788a;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 25px;
+    max-width: 650px;
+}
+
+.info h3 {
+    margin-top: 0;
+}
+
+/* Footer */
+footer {
+    background-color: #884b60;
+    color: #fff0f5;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+/* Tablet layout */
+@media (max-width: 900px) {
+    .dashboard {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    nav a {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    .welcome {
+        padding: 25px;
+    }
+
+    .welcome h2 {
+        font-size: 24px;
+    }
+
+    form {
+        padding: 20px;
+    }
+}
